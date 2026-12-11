@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-titration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Titration: the equivalence volume, the pH through a strong acid and strong base titration, the pH jump and the indicator that fits, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
